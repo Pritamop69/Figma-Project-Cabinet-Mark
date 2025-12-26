@@ -1,0 +1,220 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Georgia", serif;
+}
+
+/* Top bar Section */
+.topbar {
+    background-color: #111;
+    color: #fff;
+    font-size: 15px;
+    padding: 6px 0;
+    letter-spacing: 0.5px;
+}
+
+/* Navbar */
+.navbar {
+    padding: 20px;
+}
+
+.navbar-brand {
+    letter-spacing: 0%;
+    font-family: "Roboto Condensed";
+    font-weight: 500;
+    font-size: 40px;
+    line-height: 92px;
+    font-style: medium;
+    text-transform: uppercase;
+}
+
+.nav-icon {
+    color: #fff;
+    font-size: 18px;
+    text-decoration: none;
+}
+
+.cart-count {
+    position: absolute;
+    background: #8fa57a;
+    color: #fff;
+    font-size: 10px;
+    padding: 2px 5px;
+    border-radius: 50%;
+}
+
+/* Banner */
+.banner-section {
+    min-height: 100vh;
+    background-image: url(../images/Mask\ group.png);
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.banner-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: calc(100vh - 100px);
+}
+
+.banner-card {
+    background: #ffffff;
+    padding: 50px 60px;
+    border-radius: 12px;
+    max-width: 600px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.banner-card h1 {
+    color: #0D0D0D;
+    font-size: 50px;
+    margin-bottom: 20px;
+    font-family: "Amiri";
+    font-weight: 650;
+    line-height: 89px;
+}
+
+.banner-card p {
+    font-size: 18px;
+    color: #5E5E5E;
+    margin-bottom: 30px;
+}
+
+.banner-btn {
+    background-color: #95a986;
+    color: #fff;
+    padding: 12px 30px;
+    border-radius: 50px;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    text-decoration: none;
+}
+
+.banner-btn:hover {
+    background-color: #95a986;
+    color: white;
+
+}
+
+/* About Section */
+.section-label {
+    font-family: "Poppins";
+    font-size: 16px;
+    font-weight: 500;
+    letter-spacing: 20%;
+    line-height: 100%;
+    color: #9aa58f;
+    display: block;
+    margin-bottom: 18px;
+}
+
+.section-title {
+    font-family: "Amiri";
+    font-size: 45px;
+    font-weight: 400;
+    line-height: 60%;
+    letter-spacing: 0%;
+    margin-bottom: 10px;
+}
+
+.about-images {
+    min-height: 100px;
+}
+
+/* Devider */
+p {
+    font-family: "Poppins";
+    font-weight: 400;
+    line-height: 25px;
+    font-size: 18px;
+    letter-spacing: 0;
+}
+
+.img-first {
+    width: 425px;
+    height: 569px;
+    width: 70%;
+    border-bottom-right-radius: 30px;
+}
+
+.img-second {
+    width: 303px;
+    height: 435px;
+    width: 60%;
+    position: absolute;
+    border-top-right-radius: 30px;
+    padding-left: 16px;
+    margin-top: 52px;
+}
+
+/* Advantages */
+.section-font {
+    padding-top: 30px;
+    font-family: "Poppins";
+    font-size: 16px;
+    font-weight: 500;
+    letter-spacing: 20%;
+    line-height: 100%;
+    color: #9aa58f;
+    display: block;
+    padding-bottom: 18px;
+}
+
+.section-heading {
+    font-family: "Amiri";
+    font-size: 45px;
+    font-weight: 400;
+    line-height: 60%;
+    letter-spacing: 0%;
+    padding-bottom: 50px;
+}
+
+.advantage-item h6 {
+    font-size: 13px;
+    letter-spacing: 1px;
+    margin-top: 15px;
+}
+
+.advantage-item p {
+    font-size: 13px;
+    color: #777;
+}
+
+/* Icons */
+.icon-circle {
+    width: 70px;
+    height: 70px;
+    background-color: #95a986;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+}
+
+.icon-circle i {
+    font-size: 22px;
+    color: #010101;
+}
+
+/* Mission */
+.mission-image {
+    background: whitesmoke;
+}
+
+.mission-title {
+    font-family: "Amiri";
+    font-size: 45px;
+    letter-spacing: 0px;
+    line-height: 50px;
+    margin-bottom: 10px;
+    color: #0D0D0D;
+}
